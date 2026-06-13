@@ -1,0 +1,8 @@
+{
+  "name": "Channel Failover Merger",
+  "version": "1.0.0",
+  "description": "Merges duplicate channels (matching name + group) across identical playlists into a single channel with multiple ordered fallback streams for automatic failover. Includes dry-run preview, profile limiting, name normalization/quality tag stripping, configurable priority order, ordered primary playlist fallbacks, sequential lineup renumbering, group exclusions, playlist allowlist, and a coverage/health report.",
+  "author": "cestfa",
+  "license": "MIT",
+  "entrypoint": "plugin.py"
+}
